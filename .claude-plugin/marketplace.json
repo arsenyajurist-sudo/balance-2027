@@ -1,0 +1,23 @@
+{
+  "name": "balance-2027-marketplace",
+  "owner": {
+    "name": "Arsenia Razumovskaya"
+  },
+  "metadata": {
+    "description": "Balance 2027 — Wheel of Balance dashboard, MCP server and skill.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "balance-2027",
+      "source": "./",
+      "description": "Колесо баланса 2027: 12 сфер, замер, цели и недельный Execution Score. MCP + SKILL.md.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Arsenia Razumovskaya"
+      },
+      "license": "MIT",
+      "keywords": ["balance", "planning", "mcp", "skills"]
+    }
+  ]
+}

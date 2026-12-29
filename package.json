@@ -1,0 +1,33 @@
+{
+  "name": "balance-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Balance 2027 — Wheel of Balance dashboard with J.A.R.V.I.S. HUD, MCP server and SKILL.md for Claude Code, Kimi Code, Gemini CLI, DSH and ChatGPT.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Arsenia Razumovskaya"
+  },
+  "homepage": "https://github.com/arsenyajurist-sudo/balance-2027",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arsenyajurist-sudo/balance-2027.git"
+  },
+  "scripts": {
+    "mcp": "node mcp/server.bundle.mjs",
+    "mcp:http": "node mcp/http.bundle.mjs",
+    "start": "node mcp/http.bundle.mjs",
+    "build": "esbuild mcp/server.mjs --bundle --platform=node --format=esm --target=node20 --outfile=mcp/server.bundle.mjs && esbuild mcp/http.mjs --bundle --platform=node --format=esm --target=node20 --outfile=mcp/http.bundle.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

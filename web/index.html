@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#040a12">
+  <meta name="description" content="Колесо баланса 2027: 12 сфер, замер себя, цели на 3 месяца, 2027 и 2032, недельный Execution Score. Данные — только в вашем браузере.">
+  <title>Колесо баланса 2027 · Balance 2027</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <style>
+    :root { --ds-font-family-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    html, body, #root { height: 100%; margin: 0; }
+    body { background: #040a12; overflow: hidden; }
+    #root { min-height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>Для запуска дашборда нужен JavaScript.</noscript>
+  <script src="./vendor/react.production.min.js"></script>
+  <script src="./vendor/react-dom.production.min.js"></script>
+  <script src="./bridge.js"></script>
+  <script src="./balance-panel.js"></script>
+  <script src="./boot.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

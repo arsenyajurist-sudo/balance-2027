@@ -1,0 +1,22 @@
+{
+  "name": "balance-2027",
+  "version": "1.0.0",
+  "description": "Колесо баланса 2027: 12 сфер, замер, цели и недельный Execution Score. MCP-сервер и SKILL.md; данные — в локальном JSON.",
+  "author": "Arsenia Razumovskaya",
+  "homepage": "https://github.com/arsenyajurist-sudo/balance-2027",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": {
+    "balance-2027": {
+      "command": "node",
+      "args": ["./mcp/server.bundle.mjs"]
+    }
+  },
+  "interface": {
+    "displayName": "Balance 2027 — колесо баланса",
+    "shortDescription": "Замер 12 сфер, цели на 3 месяца / 2027 / 2032, 12 недель и Execution Score.",
+    "longDescription": "Личный дашборд и MCP-инструменты: колесо баланса, план, недельные тактики, WAM и дневные чек-ины. Данные хранятся локально в JSON, оценки и заметки не уходят третьим лицам.",
+    "developerName": "Arsenia Razumovskaya",
+    "websiteURL": "https://github.com/arsenyajurist-sudo/balance-2027"
+  }
+}

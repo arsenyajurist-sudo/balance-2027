@@ -1,0 +1,12 @@
+{
+  "name": "balance-2027",
+  "version": "1.0.0",
+  "description": "Колесо баланса 2027: 12 сфер, замер, цели 3 мес / 2027 / 2032, недельный Execution Score и чек-ины. MCP-сервер + SKILL.md. Обезличенный шаблон.",
+  "author": {
+    "name": "Arsenia Razumovskaya"
+  },
+  "homepage": "https://github.com/arsenyajurist-sudo/balance-2027",
+  "repository": "https://github.com/arsenyajurist-sudo/balance-2027",
+  "license": "MIT",
+  "keywords": ["balance", "wellbeing", "planning", "goal-setting", "mcp", "skills", "russian"]
+}

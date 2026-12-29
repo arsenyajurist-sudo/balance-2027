@@ -1,0 +1,33 @@
+{
+  "name": "Колесо баланса 2027 · Balance 2027",
+  "short_name": "Баланс 2027",
+  "description": "Интерактивное колесо баланса 12 сфер в стиле J.A.R.V.I.S. HUD: оценка себя, цели на 3 месяца, 2027 и 2032, 12-недельный цикл и недельный Execution Score. Данные хранятся только в браузере.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#040a12",
+  "theme_color": "#040a12",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

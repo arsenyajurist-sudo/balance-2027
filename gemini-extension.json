@@ -1,0 +1,13 @@
+{
+  "name": "balance-2027",
+  "version": "1.0.0",
+  "description": "Колесо баланса 2027: 12 сфер, замер, цели, недельный Execution Score и чек-ины. MCP-сервер + SKILL.md.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "balance-2027": {
+      "command": "node",
+      "args": ["${extensionPath}/mcp/server.bundle.mjs"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}

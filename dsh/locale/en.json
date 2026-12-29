@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wheel of Balance",
+    "description": "Adds a Wheel of Balance row to the left sidebar and opens a dashboard: a 12-sphere self-assessment (1–10), a coloured wheel with three-month, 2027 and 2032 targets, a quarter/annual/long-term plan, and a weekly Execution Score. Scores are stored locally in the app.",
+    "detail": "docs/DETAIL.md"
+  }
+}

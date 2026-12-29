@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "balance-2027": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.bundle.mjs"]
+    }
+  }
+}

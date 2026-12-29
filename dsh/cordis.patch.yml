@@ -1,0 +1,6 @@
+# Wheel of Balance panel: one loader row for the Host half (empty) and,
+# through package.json `dsh.client`, the browser half with the sidebar entry
+# and the dashboard page.
+- insert:
+    - id: balance-panel
+      name: '@local/dsh-balance-panel'
